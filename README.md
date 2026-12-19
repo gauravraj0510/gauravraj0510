@@ -1,6 +1,6 @@
 <a href="https://gauravraj0510.com"><img src="assets/hero.jpg" alt="Gaurav Raj. I build AI and Web3 products and trade the markets. Off the clock, I hike with a camera." width="100%" /></a>
 
-I'm a full-stack developer from Mumbai. I build AI and Web3 products, run two small companies ([Avelix](https://avelix.io) and [SolBlocks](https://solblocks.tech)), and trade the markets on a platform I wrote for myself.
+I'm a full-stack developer from Mumbai. I build AI and Web3 products and run two companies, [Avelix](https://avelix.io) and [SolBlocks](https://solblocks.tech). I also trade the markets, and I log and analyse every trade in [CryLio](https://crylio.vercel.app/), an AI-powered trading journal I wrote for myself.
 
 <img src="assets/stats.jpg" alt="5 years building products professionally. 1,377 automated tests across CryLio and Avelix Ops. 20+ people mentored. 9.53 CGPA out of 10 in Computer Engineering." width="100%" />
 
@@ -22,7 +22,7 @@ I'm a full-stack developer from Mumbai. I build AI and Web3 products, run two sm
 <td width="50%" valign="top">
 <a href="https://crylio.vercel.app/"><img src="assets/project-crylio.jpg" alt="CryLio" /></a>
 <h3>CryLio</h3>
-A trading platform I built and use for my own trading. It tracks trades, profit and risk at live prices. I log market signals, and it plans each entry, exit and order. About 29,000 lines of TypeScript with 707 automated tests.
+A trading journal I built for my own trading. I log my trades and market signals in it, and it tracks profit and risk at live prices and uses AI to show me what went well and what didn't. About 29,000 lines of TypeScript with 707 automated tests.
 <br /><br />
 <code>Next.js</code> <code>TypeScript</code> <code>Firebase</code> · <a href="https://crylio.vercel.app/">Live site</a>
 </td>
