@@ -121,7 +121,7 @@ A short bio and every link in one place.
 My work: experience, projects and resume.
 </td>
 <td width="33%" valign="top">
-<a href="https://snaps.gauravraj0510.com"><img src="assets/site-snaps.jpg" alt="snaps.gauravraj0510.com" /></a>
+<a href="https://snaps.gauravraj0510.com"><img src="assets/site-snaps-v2.jpg" alt="snaps.gauravraj0510.com" /></a>
 <b><a href="https://snaps.gauravraj0510.com">snaps.gauravraj0510.com</a></b><br />
 Over 220 photographs from my trips.
 </td>
